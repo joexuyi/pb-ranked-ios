@@ -1,0 +1,190 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+		BB0000000000000000000001 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = PBRanked/App/AppDelegate.swift; sourceTree = "<group>"; };
+		BB0000000000000000000002 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ViewController.swift; path = PBRanked/App/ViewController.swift; sourceTree = "<group>"; };
+		BB0000000000000000000003 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
+		BB0000000000000000000004 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		BB0000000000000000000005 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		BB0000000000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = PBRanked/Resources/Assets.xcassets; sourceTree = "<group>"; };
+		BB0000000000000000000007 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = PBRanked/Resources/Info.plist; sourceTree = "<group>"; };
+		BB0000000000000000000008 /* PBRanked.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PBRanked.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB0000000000000000000011 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000001 /* AppDelegate.swift */; };
+		BB0000000000000000000012 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000002 /* ViewController.swift */; };
+		BB0000000000000000000013 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000003; };
+		BB0000000000000000000014 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000004; };
+		BB0000000000000000000015 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000005; };
+		BB0000000000000000000016 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BB0000000000000000000006; };
+		BB0000000000000000000021 /* App */ = {
+					isa = PBXGroup;
+					children = (
+						BB0000000000000000000001,
+						BB0000000000000000000002,
+					);
+					name = App;
+					sourceTree = "<group>";
+				};
+		BB0000000000000000000022 /* Resources */ = {
+					isa = PBXGroup;
+					children = (
+						BB0000000000000000000006,
+						BB0000000000000000000007,
+					);
+					name = Resources;
+					sourceTree = "<group>";
+				};
+		BB0000000000000000000023 /* Products */ = {
+					isa = PBXGroup;
+					children = (
+						BB0000000000000000000008,
+					);
+					name = Products;
+					sourceTree = "<group>";
+				};
+		BB0000000000000000000024 = {
+					isa = PBXGroup;
+					children = (
+						BB0000000000000000000021,
+						BB0000000000000000000022,
+						BB0000000000000000000023,
+					);
+					sourceTree = "<group>";
+				};
+		BB0000000000000000000031 /* Sources */ = {
+					isa = PBXSourcesBuildPhase;
+					buildActionMask = 2147483647;
+					files = (
+						BB0000000000000000000011 /* AppDelegate.swift in Sources */,
+						BB0000000000000000000012 /* ViewController.swift in Sources */,
+					);
+					runOnlyForDeploymentPostprocessing = 0;
+				};
+		BB0000000000000000000032 /* Frameworks */ = {
+					isa = PBXFrameworksBuildPhase;
+					buildActionMask = 2147483647;
+					files = (
+						BB0000000000000000000013 /* WebKit.framework in Frameworks */,
+						BB0000000000000000000014 /* UIKit.framework in Frameworks */,
+						BB0000000000000000000015 /* Foundation.framework in Frameworks */,
+					);
+					runOnlyForDeploymentPostprocessing = 0;
+				};
+		BB0000000000000000000033 /* Resources */ = {
+					isa = PBXResourcesBuildPhase;
+					buildActionMask = 2147483647;
+					files = (
+						BB0000000000000000000016 /* Assets.xcassets in Resources */,
+					);
+					runOnlyForDeploymentPostprocessing = 0;
+				};
+		BB0000000000000000000041 /* Debug */ = {
+					isa = XCBuildConfiguration;
+					buildSettings = {
+						ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+						CODE_SIGNING_ALLOWED = NO;
+						GENERATE_INFOPLIST_FILE = NO;
+						INFOPLIST_FILE = PBRanked/Resources/Info.plist;
+						IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+						PRODUCT_BUNDLE_IDENTIFIER = com.joexuyi.pbranked;
+						PRODUCT_NAME = "$(TARGET_NAME)";
+						SWIFT_VERSION = 5.0;
+						TARGETED_DEVICE_FAMILY = "1,2";
+					};
+					name = Debug;
+				};
+		BB0000000000000000000042 /* Release */ = {
+					isa = XCBuildConfiguration;
+					buildSettings = {
+						ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+						CODE_SIGNING_ALLOWED = NO;
+						GENERATE_INFOPLIST_FILE = NO;
+						INFOPLIST_FILE = PBRanked/Resources/Info.plist;
+						IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+						PRODUCT_BUNDLE_IDENTIFIER = com.joexuyi.pbranked;
+						PRODUCT_NAME = "$(TARGET_NAME)";
+						SWIFT_VERSION = 5.0;
+						TARGETED_DEVICE_FAMILY = "1,2";
+					};
+					name = Release;
+				};
+		BB0000000000000000000043 /* Debug */ = {
+					isa = XCBuildConfiguration;
+					buildSettings = {
+						IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+						SDKROOT = iphoneos;
+					};
+					name = Debug;
+				};
+		BB0000000000000000000044 /* Release */ = {
+					isa = XCBuildConfiguration;
+					buildSettings = {
+						IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+						SDKROOT = iphoneos;
+					};
+					name = Release;
+				};
+		BB0000000000000000000051 /* Build configuration list for PBXNativeTarget "PBRanked" */ = {
+					isa = XCConfigurationList;
+					buildConfigurations = (
+						BB0000000000000000000041 /* Debug */,
+						BB0000000000000000000042 /* Release */,
+					);
+					defaultConfigurationIsVisible = 0;
+					defaultConfigurationName = Release;
+				};
+		BB0000000000000000000052 /* Build configuration list for PBXProject "PBRanked" */ = {
+					isa = XCConfigurationList;
+					buildConfigurations = (
+						BB0000000000000000000043 /* Debug */,
+						BB0000000000000000000044 /* Release */,
+					);
+					defaultConfigurationIsVisible = 0;
+					defaultConfigurationName = Release;
+				};
+		BB0000000000000000000061 /* PBRanked */ = {
+					isa = PBXNativeTarget;
+					buildConfigurationList = BB0000000000000000000051 /* Build configuration list for PBXNativeTarget "PBRanked" */;
+					buildPhases = (
+						BB0000000000000000000031 /* Sources */,
+						BB0000000000000000000032 /* Frameworks */,
+						BB0000000000000000000033 /* Resources */,
+					);
+					buildRules = (
+					);
+					dependencies = (
+					);
+					name = PBRanked;
+					productName = PBRanked;
+					productReference = BB0000000000000000000008 /* PBRanked.app */;
+					productType = "com.apple.product-type.application";
+				};
+		BB0000000000000000000062 /* Project object */ = {
+					isa = PBXProject;
+					attributes = {
+						BuildIndependentTargetsInParallel = 1;
+						LastUpgradeCheck = 1500;
+					};
+					buildConfigurationList = BB0000000000000000000052 /* Build configuration list for PBXProject "PBRanked" */;
+					compatibilityVersion = "Xcode 14.0";
+					developmentRegion = en;
+					hasScannedForEncodings = 0;
+					knownRegions = (
+						en,
+						Base,
+					);
+					mainGroup = BB0000000000000000000024;
+					productRefGroup = BB0000000000000000000023 /* Products */;
+					projectDirPath = "";
+					projectRoot = "";
+					targets = (
+						BB0000000000000000000061 /* PBRanked */,
+					);
+				};
+	};
+	rootObject = BB0000000000000000000062 /* Project object */;
+}
