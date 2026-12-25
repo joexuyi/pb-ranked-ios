@@ -1,0 +1,40 @@
+name: Build PBRanked IPA (unsigned)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'PBRanked/**'
+      - 'PBRanked.xcodeproj/**'
+      - 'scripts/**'
+      - '.github/workflows/build-ipa.yml'
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Show toolchain
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-path
+      - name: Generate AppIcon PNG from base64 copy
+        run: |
+          chmod +x scripts/make_icon.sh
+          scripts/make_icon.sh
+      - name: Build unsigned .app (xcodebuild, no signing)
+        run: |
+          xcodebuild -project PBRanked.xcodeproj -target PBRanked \
+            -configuration Release -sdk iphoneos \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO \
+            SYMROOT="$PWD/build/xcode" build
+      - name: Package IPA
+        run: |
+          APP=$(find build/xcode -name 'PBRanked.app' -maxdepth 3 | head -1)
+          echo "app: $APP"
+          mkdir -p build/Payload
+          cp -R "$APP" build/Payload/
+          (cd build && zip -qr PBRanked.ipa Payload)
+          ls -lh build/PBRanked.ipa
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PBRanked-unsigned-ipa
+          path: build/PBRanked.ipa
